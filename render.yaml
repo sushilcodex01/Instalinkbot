@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: instagram-telegram-bot-python
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: PORT
+        value: 5000
+    healthCheckPath: /
+    autoDeploy: true
