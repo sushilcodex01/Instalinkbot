@@ -10,6 +10,8 @@
 <p align="center">
   <strong>A sophisticated Telegram bot for seamless media downloading and sharing, specializing in Instagram and YouTube content retrieval with enhanced user interface and interaction capabilities.</strong>
 </p>
+## ✨ Replit link = https://replit.com/@yohidox425/TeleInstaBot
+## ✨ Bot Demo = https://t.me/installinkbot
 
 ## 🌟 Features
 
